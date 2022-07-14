@@ -50,7 +50,10 @@ Motor vs. Servo:
 
 The motors we will use are the following
 
-[[drawings/images/servo.jpg]]   [[drawings/images/continues.gif]]
+Servo           |  Motor 
+:-------------------------:|:-------------------------:
+[[drawings/images/servo.jpg]]  | [[drawings/images/continues.gif]]
+   
 Picture credits Adafruit:
 https://www.adafruit.com/product/169 & https://www.adafruit.com/product/2442
 
