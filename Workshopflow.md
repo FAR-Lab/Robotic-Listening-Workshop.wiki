@@ -72,7 +72,7 @@ For physical design  of the robot we will use and extend the ideas from [Rob Ive
 
 A few examples from his website and shop [www.robives.com](www.robives.com):
 
-`Goose!`           |  `Paper Comet` 
-:-------------------------:|:-------------------------:
-<img src="https://www.robives.com/wp-content/uploads/2022/06/goose-1000.jpg" /> | [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
+|  `Paper Comet` 
+|:-------------------------:
+ [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
 
