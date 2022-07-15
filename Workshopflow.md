@@ -48,7 +48,7 @@ When ever a robot motion is triggered by the above detection; the motion shown b
 
 
 ### Servos 
-This brings us into the physical world. Each robot can use a servo and a motor. While very similar there is a fundamental difference. The motor can turn continually in one direction, while the servo sticks to one angle (between 0$\text{\textdegree}$ and 180$\text{\textdegree}$).
+This brings us into the physical world. Each robot can use a servo and a motor. While very similar there is a fundamental difference. The motor can turn continually in one direction, while the servo sticks to one angle (between 0&deg; and 180&deg;).
 
 For the Robot motion design the following holds:
 
@@ -70,7 +70,7 @@ https://www.adafruit.com/product/169 & https://www.adafruit.com/product/2442
 For physical design  of the robot we will use and extend the ideas from [Rob Ives](https://www.instagram.com/robivescom/). He has created many `Paper animations` that are articulated in some way. The templates can be downloaded and replicated and connected to motors an servos. 
 
 
-A few examples from his website and shop [www.robives.com](www.robives.com):
+An examples from his website and shop [www.robives.com](www.robives.com):
 
 |  `Paper Comet` 
 |:-------------------------:
