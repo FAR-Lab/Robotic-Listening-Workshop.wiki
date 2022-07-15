@@ -66,5 +66,5 @@ A few examples from his website and shop (www.robives.com)[www.robives.com]:
 
 `Goose!`           |  `Paper Comet` 
 :-------------------------:|:-------------------------:
-!()[https://www.robives.com/wp-content/uploads/2022/06/GooseGIF.gif]  | !()[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]
+[[https://www.robives.com/wp-content/uploads/2022/06/GooseGIF.gif]]  | [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
 
