@@ -21,15 +21,21 @@ In the following example I have a simple model that can detect when someone is t
 
 ### Event description in Node-RED
 
-After the model is trained we need to describe what the robot should do when it hears a certain class of audio. Besides the detected audio class it can also react to some other additional audio features, like the direction of arrival, as well as volume and the change in volume. These events can then be connected to a behavior of the robot. For one detection and one robotic behavior this will look something like this:
+After the model is trained we need to describe what the robot should do when it hears a certain class of audio. Besides the detected audio class it can also react to some other additional audio features, like the **direction of arrival**, as well as **volume** and the **change in volume**. These events can then be connected to a behavior of the robot. For one detection and one robotic behavior this will look something like this:
 
 [[drawings/images/flow.png]]
+
+
+
+
+<kbd>
+<img align="left" src="drawings/images/detection.png" height="400" />
 
 To specify the a certain event double-clicking the left node will bring up a menu in which the relevant parameters can be set. in this `loud music` example it would look something like this:
 
 
-<kbd>
-<img src="drawings/images/detection.png" height="350" />
+<br clear="left"/>
+
 </kbd>
 
 
@@ -40,7 +46,7 @@ In this node you upload the model generated from TeachableMachines, select the s
 The Robotic nodes lets you design the motion of a servo and a motor (more about those two in the next section.) So double-clicking on the right node that says `Robot Controller!` reveals the following controls:
 
 <kbd>
-<img src="drawings/images/motion.png" height="350"/>
+<img src="drawings/images/motion.png" height="400"/>
 </kbd>
 
 
@@ -51,8 +57,6 @@ When ever a robot motion is triggered by the above detection; the motion shown b
 This brings us into the physical world. Each robot can use a servo and a motor. While very similar there is a fundamental difference. The motor can turn continually in one direction, while the servo sticks to one angle (between 0&deg; and 180&deg;).
 
 For the Robot motion design the following holds:
-
-Motor vs. Servo:
 * For a motor the graph shows the speed (up=>forward & down=>backwards).
 * For a servo the graph shows the angel (up=>left & down => right).
 
