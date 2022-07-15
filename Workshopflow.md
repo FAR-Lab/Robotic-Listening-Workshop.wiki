@@ -29,7 +29,7 @@ To specify the a certain event double-clicking the left node will bring up a men
 
 
 <kbd>
-<img src="drawings/images/detection.png" />
+<img src="drawings/images/detection.png" height="200" />
 </kbd>
 
 
@@ -39,7 +39,10 @@ In this node you upload the model generated from TeachableMachines, select the s
 
 The Robotic nodes lets you design the motion of a servo and a motor (more about those two in the next section.) So double-clicking on the right node that says `Robot Controller!` reveals the following controls:
 
-[[drawings/images/motion.png]]
+<kbd>
+<img src="drawings/images/motion.png" height="200"/>
+</kbd>
+
 
 When ever a robot motion is triggered by the above detection; the motion shown by the graph in the center is executed over a period of time. The graph can easily be manipulated by clicking and dragging node. The length of the motion can be adjust by the sliders on the bottom. 
 
