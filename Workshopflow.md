@@ -26,29 +26,38 @@ After the model is trained we need to describe what the robot should do when it 
 [[drawings/images/flow.png]]
 
 
-
+</br>
+</br> 
 
 
 <img align="left" src="drawings/images/detection.png" height="400" />
 
 To specify a certain event `double-clicking` the left node will bring up a menu in which the relevant parameters can be selected. As an example we try to detect when music is playing and its loud.
 
+</br> 
+
+In this node you upload the model generated from `TeachableMachines` , select the sound class you are interested in, and the other available parameters. When ever these parameters match the node sends out a trigger that can be detected by a `Robot controller!` node. 
+
 <br clear="left"/>
 
+</br>
+</br>   
 
-
-In this node you upload the model generated from TeachableMachines, select the sound class you are interested in, and the other parameters shown.
 
 ### Robot motion design in Node-RED
 
-The Robotic nodes lets you design the motion of a servo and a motor (more about those two in the next section.) So double-clicking on the right node that says `Robot Controller!` reveals the following controls:
-
-<kbd>
-<img src="drawings/images/motion.png" height="400"/>
-</kbd>
+The Robotic nodes lets you design the motion of a servo and a motor (more about those two in the next section.) 
 
 
-When ever a robot motion is triggered by the above detection; the motion shown by the graph in the center is executed over a period of time. The graph can easily be manipulated by clicking and dragging node. The length of the motion can be adjust by the sliders on the bottom. 
+<img align="right" src="drawings/images/motion.png" height="400"/>
+`Double-clicking` on the right node that says `Robot Controller!` reveals the controls shown on the right.
+
+</br> 
+
+Whenever a robot motion gets triggered a detection node (see above); the robot performs the motion on the graph over a period of time. The graph can easily be manipulated by clicking and dragging the black/red dots around. The length of the motion can be adjust by the sliders on the bottom. The Dropdown menu lets us choose to either address a Motor or Servo.
+
+<br clear="right"/>
+
 
 
 ### Servos 
