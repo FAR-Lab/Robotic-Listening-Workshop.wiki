@@ -6,7 +6,7 @@ This workshop is an introduction enabling robots to recognize contextual sound c
 
 [Sign up for the workshop here.](https://design.tech.cornell.edu/summerworkshops/#interactivesound)
 
-## In the workshop, we will:
+## In the workshop, we will...
  * ... explore the interaction design space for robots in the acoustic context.
  * ... learn how to collect datasets and use them for (re)training Neural Nets for your chosen interaction concept.
  * ... build a robot system that can react and move to the auditory cues.
@@ -20,14 +20,20 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 |        Tools and "How to" 11am-2pm (w/ lunch break)       | Robot building + clinic 5pm-6:30pm | Robot building + clinic 5pm-6:30pm |          *Finalizing projects* 1pm-4pm          |
 | Brainstorming &  Early Sketches 2pm-4pm |          Critique 7pm-8pm         |          Critique 7pm-8pm         | Project presentation & Drinks 4pm-7pm |
 
-## Details:
-**Materials:** Robotics, sensing, and building hardware (provided)  
-**Requirements:** Laptop  
-**Intended Audience:** Software Engineers, Digital Media Professionals, Roboticists, Researchers, Hobbyists, Tinkerers  
-**Format:** This workshop will feature evening workshop hours to encourage attendance by working professionals.
+## Details
+
+**Materials:** Robotics, sensing, and building hardware (provided)
+
+**Requirements:** Laptop 
+
+**Intended Audience:** Software Engineers, Digital Media Professionals, Roboticists, Researchers, Hobbyists, Tinkerers
+
+**Format:** This workshop will feature evening workshop hours to encourage attendance by working professionals
+
 **Workshop fee:** $150 registration fee plus $150 for materials kit
 
-## Bio:
+## Organizers:
+
 [Guy Hoffman](http://hrc2.io/) is an Associate Professor in the Sibley School of Mechanical and Aerospace Engineering at Cornell University. His research group studies the engineering and social aspects of interactions between humans and robots with the goal of designing robots that best support human values. 
 
 [David Goedicke](https://www.davidgoedicke.com/) is a PhD candidate in Information Science based at Cornell Tech. He designs and develops prototypes to explore how people could interact with technology in the future. My thesis work explores  how contextual sound can help picking the right behaviors for robots.
