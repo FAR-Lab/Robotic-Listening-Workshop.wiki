@@ -8,7 +8,7 @@ While we use many different technologies, we have tried to abstract away many el
 * Event description in Node-RED
 * Robot motion design in Node-RED
 * Servos (For designing a robotic automaton that reacts to the events.)
-* Robotic Design 
+* [Robot design](#Robotic-design)
 
 
 &nbsp;
@@ -94,7 +94,7 @@ https://www.adafruit.com/product/169 & https://www.adafruit.com/product/2442
  
 &nbsp;
 &nbsp;
-### Robotic Design 
+### Robot design 
 For the robot's physical design, we will use and extend the ideas from [Rob Ives](https://www.instagram.com/robivescom/). He has created many `Paper animations` that are articulated in some way. The templates can be downloaded, replicated, and connected to motors and servos. 
 
 
