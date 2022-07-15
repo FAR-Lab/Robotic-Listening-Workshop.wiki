@@ -65,7 +65,7 @@ For physical design  of the robot we will use and extend the ideas from Rob Ives
 
 A few examples from his website and shop (www.robives.com)[www.robives.com]:
 
-`Tiny Cork Dragon`           |  `Paper Comet` 
+`Goose!`           |  `Paper Comet` 
 :-------------------------:|:-------------------------:
-[[https://www.robives.com/wp-content/uploads/2020/11/dragonGIF.gif]]  | [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
+[[https://www.robives.com/wp-content/uploads/2022/06/goose-1000.jpg]]  | [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
 
