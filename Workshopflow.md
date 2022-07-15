@@ -28,15 +28,13 @@ After the model is trained we need to describe what the robot should do when it 
 
 
 
-<kbd>
+
 <img align="left" src="drawings/images/detection.png" height="400" />
 
-To specify the a certain event double-clicking the left node will bring up a menu in which the relevant parameters can be set. in this `loud music` example it would look something like this:
-
+To specify a certain event `double-clicking` the left node will bring up a menu in which the relevant parameters can be selected. As an example we try to detect when music is playing and its loud.
 
 <br clear="left"/>
 
-</kbd>
 
 
 In this node you upload the model generated from TeachableMachines, select the sound class you are interested in, and the other parameters shown.
