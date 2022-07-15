@@ -13,7 +13,7 @@ This workshop is an introduction enabling robots to recognize contextual sound c
 
 This workshop is set up as two Sunday sessions with two mid-week evening building and critique sessions. 
 
-## Workshop schedule 
+## Schedule 
 |                  Sunday (August 7th)                  |             Tuesday  (August 9th)           |            Thursday  (August 11th)           |                 Sunday (August 14th)                 |
 |:----------------------------------------|:------------------------------|:------------------------------|:--------------------------------------|
 |          Inspiration 10am - 11am                                         ||                                |                                        |
