@@ -29,7 +29,7 @@ To specify the a certain event double-clicking the left node will bring up a men
 
 
 <kbd>
-<img src="drawings/images/detection.png" height="200" />
+<img src="drawings/images/detection.png" height="350" />
 </kbd>
 
 
@@ -40,7 +40,7 @@ In this node you upload the model generated from TeachableMachines, select the s
 The Robotic nodes lets you design the motion of a servo and a motor (more about those two in the next section.) So double-clicking on the right node that says `Robot Controller!` reveals the following controls:
 
 <kbd>
-<img src="drawings/images/motion.png" height="200"/>
+<img src="drawings/images/motion.png" height="350"/>
 </kbd>
 
 
@@ -74,5 +74,5 @@ A few examples from his website and shop [www.robives.com](www.robives.com):
 
 `Goose!`           |  `Paper Comet` 
 :-------------------------:|:-------------------------:
-[https://www.robives.com/wp-content/uploads/2022/06/goose-1000.jpg] | [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
+<img src="https://www.robives.com/wp-content/uploads/2022/06/goose-1000.jpg" /> | [[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
 
