@@ -13,6 +13,7 @@ While we use many different technologies we have tried to abstract away many ele
 
 </br> 
 </br> 
+
 ### TeachableMachines
 With teachable machines we collect data train a (ML) model that can later be used to distinguish the different recorded classes of sounds.
 
@@ -23,6 +24,7 @@ In the following example I have a simple model that can detect when someone is t
 
 </br> 
 </br> 
+
 ### Event description in Node-RED
 
 After the model is trained we need to describe what the robot should do when it hears a certain class of audio. Besides the detected audio class it can also react to some other additional audio features, like the **direction of arrival**, as well as **volume** and the **change in volume**. These events can then be connected to a behavior of the robot. For one detection and one robotic behavior this will look something like this:
@@ -65,6 +67,7 @@ Whenever a robot motion gets triggered a detection node (see above); the robot p
 
 </br>
 </br> 
+
 ### Servos 
 This brings us into the physical world. Each robot can use a servo and a motor. While very similar there is a fundamental difference. The motor can turn continually in one direction, while the servo sticks to one angle (between 0&deg; and 180&deg;).
 
@@ -84,6 +87,7 @@ https://www.adafruit.com/product/169 & https://www.adafruit.com/product/2442
 
 </br> 
 </br> 
+
 ### Robotic Design 
 For physical design  of the robot we will use and extend the ideas from [Rob Ives](https://www.instagram.com/robivescom/). He has created many `Paper animations` that are articulated in some way. The templates can be downloaded and replicated and connected to motors an servos. 
 
