@@ -35,7 +35,7 @@ After the model is trained we need to describe what the robot should do when it 
 
 <img align="left" src="drawings/images/detection.png" height="400" />
 
-To specify a certain event `double-clicking` the left node will bring up a menu in which the relevant parameters can be selected. As an example we try to detect when music is playing and its loud.
+To specify a certain event `double-clicking` the left node will bring up a menu in which the relevant parameters can be selected. As an example we try to detect when music is playing and its loud.  
 
 
 
@@ -53,7 +53,7 @@ The Robotic nodes lets you design the motion of a servo and a motor (more about 
 
 
 <img align="right" src="drawings/images/motion.png" height="400"/>
-`Double-clicking` on the right node that says `Robot Controller!` reveals the controls shown on the right.
+`Double-clicking` on the right node that says `Robot Controller!` reveals the controls shown on the right.  
 
 
 
