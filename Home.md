@@ -17,10 +17,10 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 | Brainstorming &  Early Sketches ~2pm-4pm |          Critique ~7pm         |          Critique ~7pm         | Project presentation & Drinks 4pm-~7pm |
 
 ## Details:
-**Materials:** RPI or equivalent Microphones and servos. (provided)
-**Requirements:** Laptop
-**Intended Audience:** Roboticists, Researchers, Hobbyists, Tinkerers
-**Format:** This workshop will feature evening workshop hours (see above for specific hours)
+**Materials:** RPI or equivalent Microphones and servos. (provided)  
+**Requirements:** Laptop  
+**Intended Audience:** Roboticists, Researchers, Hobbyists, Tinkerers  
+**Format:** This workshop will feature evening workshop hours (see above for specific hours)  
 **Workshop fee:** $100 registration fee plus $150 for materials kit
 
 ## Bio:
