@@ -27,7 +27,11 @@ After the model is trained we need to describe what the robot should do when it 
 
 To specify the a certain event double-clicking the left node will bring up a menu in which the relevant parameters can be set. in this `loud music` example it would look something like this:
 
-[[drawings/images/detection.png]]
+
+<kbd>
+<img src="drawings/images/detection.png" />
+</kbd>
+
 
 In this node you upload the model generated from TeachableMachines, select the sound class you are interested in, and the other parameters shown.
 
