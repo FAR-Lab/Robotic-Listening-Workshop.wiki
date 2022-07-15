@@ -4,11 +4,11 @@ This document gives a quick technical rundown of how we connected different syst
 
 While we use many different technologies, we have tried to abstract away many elements while retaining the freedom to design the interactions you are interested in. The components used are:
 
-* TeachableMachines (For data collection and MachineLearning(ML) training)
-* Event description in Node-RED
-* Robot motion design in Node-RED
-* Servos (For designing a robotic automaton that reacts to the events.)
-* [Robot design](#Robotic-design)
+* [TeachableMachines (For data collection and MachineLearning(ML) training)](#teachablemachines)
+* [Event description in Node-RED](#context-description-in-node-red)
+* [Robot motion design in Node-RED](#robot-motion-design-in-node-red)
+* [Servos (For designing a robotic automaton that reacts to the events.)](#servos)
+* [Robot design](#robot-design)
 
 
 &nbsp;
