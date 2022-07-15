@@ -37,8 +37,8 @@ After the model is trained we need to describe what the robot should do when it 
 
 To specify a certain event `double-clicking` the left node will bring up a menu in which the relevant parameters can be selected. As an example we try to detect when music is playing and its loud.  
 
-
-
+&nbsp;
+&nbsp;
 
 In this node you upload the model generated from `TeachableMachines` , select the sound class you are interested in, and the other available parameters. When ever these parameters match the node sends out a trigger that can be detected by a `Robot controller!` node. 
 
@@ -56,8 +56,8 @@ The Robotic nodes lets you design the motion of a servo and a motor (more about 
 `Double-clicking` on the right node that says `Robot Controller!` reveals the controls shown on the right.  
 
 
-
-
+&nbsp;
+&nbsp;
 
 Whenever a robot motion gets triggered a detection node (see above); the robot performs the motion on the graph over a period of time. The graph can easily be manipulated by clicking and dragging the black/red dots around. The length of the motion can be adjust by the sliders on the bottom. The Dropdown menu lets us choose to either address a Motor or Servo.
 
