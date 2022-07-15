@@ -39,15 +39,15 @@ After the model is trained we need to describe what the robot should do when it 
 <img align="left" src="drawings/images/detection.png" height="400" />
 
 To specify a certain event `double-clicking` the left node will bring up a menu in which the relevant parameters can be selected. As an example we try to detect when music is playing and its loud.
-
+</br> 
+</br> 
 </br> 
 </br> 
 In this node you upload the model generated from `TeachableMachines` , select the sound class you are interested in, and the other available parameters. When ever these parameters match the node sends out a trigger that can be detected by a `Robot controller!` node. 
 
 <br clear="left"/>
 
-</br>
-</br>   
+  
 
 
 ### Robot motion design in Node-RED
@@ -58,15 +58,14 @@ The Robotic nodes lets you design the motion of a servo and a motor (more about 
 <img align="right" src="drawings/images/motion.png" height="400"/>
 `Double-clicking` on the right node that says `Robot Controller!` reveals the controls shown on the right.
 
-</br> 
+
 </br> 
 Whenever a robot motion gets triggered a detection node (see above); the robot performs the motion on the graph over a period of time. The graph can easily be manipulated by clicking and dragging the black/red dots around. The length of the motion can be adjust by the sliders on the bottom. The Dropdown menu lets us choose to either address a Motor or Servo.
 
 <br clear="right"/>
 
 
-</br>
-</br> 
+
 
 ### Servos 
 This brings us into the physical world. Each robot can use a servo and a motor. While very similar there is a fundamental difference. The motor can turn continually in one direction, while the servo sticks to one angle (between 0&deg; and 180&deg;).
@@ -85,8 +84,7 @@ Picture credits Adafruit:
 https://www.adafruit.com/product/169 & https://www.adafruit.com/product/2442
 
 
-</br> 
-</br> 
+ 
 
 ### Robotic Design 
 For physical design  of the robot we will use and extend the ideas from [Rob Ives](https://www.instagram.com/robivescom/). He has created many `Paper animations` that are articulated in some way. The templates can be downloaded and replicated and connected to motors an servos. 
