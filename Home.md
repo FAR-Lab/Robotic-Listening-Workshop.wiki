@@ -32,7 +32,7 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 
 **Workshop fee:** $150 registration fee plus $150 for materials kit
 
-## Organizers:
+## Organizers
 
 [Guy Hoffman](http://hrc2.io/) is an Associate Professor in the Sibley School of Mechanical and Aerospace Engineering at Cornell University. His research group studies the engineering and social aspects of interactions between humans and robots with the goal of designing robots that best support human values. 
 
