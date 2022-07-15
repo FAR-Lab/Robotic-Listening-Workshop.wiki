@@ -60,7 +60,11 @@ https://www.adafruit.com/product/169 & https://www.adafruit.com/product/2442
 
 ### Robotic Design 
 For physical design  of the robot we will use and extend the ideas from Rob Ives see (https://www.instagram.com/robivescom/)[https://www.instagram.com/robivescom/]. He has created many `Paper animations` that are articulated in some way. The templates can be downloaded and replicated and connected to motors an servos. 
-As an example a `Goose!` and `Paper Comet`.
-[[https://www.robives.com/wp-content/uploads/2022/06/GooseGIF.gif]][[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]]
-Linked from `www.robives.com`.
+
+
+A few examples from his website and shop (www.robives.com)[www.robives.com]:
+
+`Goose!`           |  `Paper Comet` 
+:-------------------------:|:-------------------------:
+!()[https://www.robives.com/wp-content/uploads/2022/06/GooseGIF.gif]  | !()[https://www.robives.com/wp-content/uploads/2021/12/ezgif.com-gif-maker-1.gif]
 
