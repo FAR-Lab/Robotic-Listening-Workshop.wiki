@@ -35,7 +35,7 @@ Here is an example  in which a *loud music* context  relates to a specific mecha
 [[drawings/images/flow.png]]
 
 
-
+&nbsp;
 
 <img align="left" src="drawings/images/detection.png" height="400" />
 
