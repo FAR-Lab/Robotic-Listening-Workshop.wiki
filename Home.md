@@ -9,7 +9,8 @@ This workshop is an introduction enabling robots to recognize contextual sound c
 ## In the workshop, we will...
  * ... explore the interaction design space for robots in the acoustic context.
  * ... learn how to collect datasets and use them for (re)training Neural Nets for your chosen interaction concept.
- * ... build a robot system that can react and move to the auditory cues.
+ * ... learn about mechanical linkages and motion design for expressiveness. 
+ * ... build a robot that can react and move to the auditory cues.
 
 This workshop is set up as two Sunday sessions with two mid-week evening building and critique sessions. 
 
