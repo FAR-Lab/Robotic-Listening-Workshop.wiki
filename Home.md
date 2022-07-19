@@ -1,6 +1,6 @@
 # Robotic Listening Workshop (Summer 2022)
 
-**Join us at Cornell Tech for a hands-on workshop to explore how social robots can listen to their surroundings and react appropriately.**
+**Join us at Cornell Tech for this hands-on workshop to design social robots that can listen to their surroundings and react appropriately.**
 
 ### Motivation
 For robots to function in human society, they need to understand the social soundscape around them. This understanding can enable them to act appropriately and to initiate interactions. 
