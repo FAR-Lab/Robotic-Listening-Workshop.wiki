@@ -27,9 +27,9 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 
 ## Details
 
-**Materials:** Robotics, sensing, and building hardware (provided)
+**Materials:** Robotics, sensing, and prototyping hardware (provided)
 
-**Requirements:** Laptop 
+**Requirements:** Laptop
 
 **Intended Audience:** Software Engineers, Digital Media Professionals, Roboticists, Researchers, Hobbyists, Tinkerers
 
