@@ -1,16 +1,20 @@
 # Robotic Listening Workshop (Summer 2022)
 
+**Join us at Cornell Tech for a hands-on workshop to explore how social robots can listen to their surroundings and react appropriately.**
+
+### Motivation
 For robots to function in human society, they need to understand the social soundscape around them. This understanding can enable them to act appropriately and to initiate interactions. 
 
+### Overview
 This workshop is an introduction enabling robots to recognize contextual sound cues and to design appropriate behaviors and interactions in response.  We will integrate interactive sound recognition capability into simple robots. We will build a basic robot to work with, or you can bring your own robot.
 
-[Sign up for the workshop here.](https://design.tech.cornell.edu/summerworkshops/#interactivesound)
+### [Sign up for the workshop here](https://design.tech.cornell.edu/summerworkshops/#interactivesound)
 
-## In the workshop, we will...
- * ... explore the interaction design space for robots in the acoustic context.
- * ... learn how to collect datasets and use them for (re)training Neural Nets for your chosen interaction concept.
- * ... learn about mechanical linkages and motion design for expressiveness. 
- * ... build a robot that can react and move to the auditory cues.
+## In the workshop, you will...
+ * ... design an interaction concept for social robots that listen to their surroundings.
+ * ... learn how to collect datasets and use them for training Neural Nets for your chosen interaction concept.
+ * ... learn about mechanisms and motion design for expressiveness. 
+ * ... build a robot prototype that can react and move to auditory signals.
 
 This workshop is set up as two Sunday sessions with two mid-week evening building and critique sessions. 
 
