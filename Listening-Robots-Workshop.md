@@ -16,7 +16,7 @@ This workshop is an introduction to design "listening robots" that can recognize
  * ... design an interaction concept for social robots that listen to their surroundings.
  * ... learn how to collect datasets and use them for training Neural Nets for your chosen interaction concept.
  * ... learn about mechanisms and motion design for expressiveness. 
- * ... build a robot prototype that can react and move to auditory signals.
+ * ... combine all of the above to build a robot prototype that can react and move to auditory signals.
 
 This workshop is set up as two Sunday sessions with two mid-week evening building and critique sessions. 
 
