@@ -1,6 +1,8 @@
-# Robotic Listening Workshop (07-14 Aug 2022)
+# Listening Robots Workshop (07-14 Aug 2022)
 
 **Join us at Cornell Tech for this hands-on workshop to design social robots that can listen to their surroundings and react appropriately.**
+
+<img src="https://github.com/FAR-Lab/Robotic-Listening-Workshop/blob/main/assets/guy-building-blossom.jpeg" width=800px>
 
 ### Motivation
 For robots to function in human society, they need to understand the social soundscape around them. This understanding can enable them to act appropriately and to initiate interactions. 
