@@ -1,4 +1,4 @@
-# Robotic Listening Workshop (Summer 2022)
+# Robotic Listening Workshop (07-14 Aug 2022)
 
 **Join us at Cornell Tech for this hands-on workshop to design social robots that can listen to their surroundings and react appropriately.**
 
@@ -6,7 +6,7 @@
 For robots to function in human society, they need to understand the social soundscape around them. This understanding can enable them to act appropriately and to initiate interactions. 
 
 ### Overview
-This workshop is an introduction enabling robots to recognize contextual sound cues and to design appropriate behaviors and interactions in response.  We will integrate interactive sound recognition capability into simple robots. We will build a basic robot to work with, or you can bring your own robot.
+This workshop is an introduction to design "listening robots" that can recognize sound cues and react appropriately in response.  We will integrate interactive sound recognition capability into simple robots. You will build a basic robot to work with, or you can bring your own robot.
 
 ### [Sign up for the workshop here](https://design.tech.cornell.edu/summerworkshops/#interactivesound)
 
@@ -22,7 +22,7 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 |                  Sunday (August 7th)                  |             Tuesday  (August 9th)           |            Thursday  (August 11th)           |                 Sunday (August 14th)                 |
 |:----------------------------------------|:------------------------------|:------------------------------|:--------------------------------------|
 |          Inspiration 10am - 11am                                         ||                                |                                        |
-|        Tools and "How to" 11am-2pm (w/ lunch break)       | Robot building + clinic 5pm-6:30pm | Robot building + clinic 5pm-6:30pm |          *Finalizing projects* 1pm-4pm          |
+|        Tools and "How to" 11am-2pm (w/ lunch break)       | Robot building + programming clinic 5pm-6:30pm | Robot building + programming clinic 5pm-6:30pm |          Finalizing projects 1pm-4pm          |
 | Brainstorming &  Early Sketches 2pm-4pm |          Critique 7pm-8pm         |          Critique 7pm-8pm         | Project presentation & Drinks 4pm-7pm |
 
 ## Details
