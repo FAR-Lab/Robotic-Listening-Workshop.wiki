@@ -10,7 +10,9 @@ For robots to function in human society, they need to understand the social soun
 ### Overview
 This workshop is an introduction to design "listening robots" that can recognize sound cues and react appropriately in response.  We will integrate interactive sound recognition capability into simple robots. You will build a basic robot to work with, or you can bring your own robot.
 
-### [Sign up for the workshop here](https://design.tech.cornell.edu/summerworkshops/#interactivesound)
+### [Sign up for the workshop here](https://design.tech.cornell.edu/summerworkshops/#interactivesound) 
+
+The workshop is **limited to 10 participants**, so you are encouraged to sign up early.
 
 ## In the workshop, you will...
  * ... design an interaction concept for social robots that listen to their surroundings.
