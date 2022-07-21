@@ -1,21 +1,21 @@
 ## 07-14 Aug 2022
 
-**Join us at Cornell Tech for this hands-on workshop to design social robots that can listen to their surroundings and react appropriately.**
+**Join us at Cornell Tech for this hands-on workshop where we will be designing social robots that can listen to their surroundings and react appropriately.**
 
 <img src="https://github.com/FAR-Lab/Robotic-Listening-Workshop/blob/main/assets/guy-building-blossom.jpeg" width=800px>
 
 ### Motivation
-For robots to function in human society, they need to understand the social soundscape around them. This understanding can enable them to act appropriately and to initiate interactions. 
+For robots to function in human society, they need to understand the social soundscape around them and use this understanding to provide appropriate interactions.
 
 ### Overview
-This workshop is an introduction to design "listening robots" that can recognize sound cues and react appropriately in response.  We will integrate interactive sound recognition capability into simple robots. You will build a basic robot to work with, or you can bring your own robot.
+This workshop is an introduction to design "listening robots" that can recognize sound cues and react appropriately in response. We will integrate interactive sound recognition capability into simple robots. You will build a basic robot to work with or you can bring your own robot.
 
 ### [Sign up for the workshop here](https://design.tech.cornell.edu/summerworkshops/#interactivesound) 
 
 The workshop is **limited to 10 participants**, so you are encouraged to sign up early.
 
 ## In the workshop, you will...
- * ... design an interaction concept for social robots that listen to their surroundings.
+ * ... design an interaction concept for a social robot that listens to its surroundings.
  * ... learn how to collect datasets and use them for training Neural Nets for your chosen interaction concept.
  * ... learn about mechanisms and motion design for expressiveness. 
  * ... combine all of the above to build a robot prototype that can react and move to auditory signals.
