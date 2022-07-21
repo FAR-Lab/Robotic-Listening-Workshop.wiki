@@ -1,4 +1,4 @@
-# Listening Robots Workshop (07-14 Aug 2022)
+## 07-14 Aug 2022
 
 **Join us at Cornell Tech for this hands-on workshop to design social robots that can listen to their surroundings and react appropriately.**
 
