@@ -24,10 +24,10 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 
 ## Schedule 
 |                  Tuesday(August 9th)                  |             Wednesday (August 10th)           |            Thursday  (August 11th)      |
-|:----------------------------------------|:------------------------------|:------------------------------|
-|        Tools and "How to" 11am-12pm     | Robot building introduction 11am-12pm |     Questions and answers 11pm-12pm    |
+|:----------------------------------------:|:------------------------------:|:------------------------------:|
+|        Tools and "How to" 11am-12pm     | Robot building  and tool introduction 11am-12pm |     Questions and answers 11pm-12pm    |
 | Interaction Prototyping 12pm-1pm |      Idea development and prototyping 12pm-2pm         |          Building time 12pm-1pm         |
-|Brainstorming &  Early Sketches 12pm-2pm | | Presentations and ideas 1pm-2pm|
+|Brainstorming &  Early Sketches 1pm-2pm | | Presentations and ideas 1pm-2pm|
 
 ## Details
 
