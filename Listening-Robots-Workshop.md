@@ -39,10 +39,15 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 
 **Format:** This workshop will feature evening workshop hours to encourage attendance by working professionals
 
-**Workshop fee:** $150 registration fee plus $150 for materials kit
+**Workshop fee:**  ~$150 for materials kit~ (1)
 
 ## Organizers
 
 [Guy Hoffman](http://hrc2.io/) is an Associate Professor in the Sibley School of Mechanical and Aerospace Engineering at Cornell University. His research group studies the engineering and social aspects of interactions between humans and robots with the goal of designing robots that best support human values. 
 
 [David Goedicke](https://www.davidgoedicke.com/) is a PhD candidate in Information Science based at Cornell Tech. He designs and develops prototypes to explore how people could interact with technology in the future. My thesis work explores  how contextual sound can help picking the right behaviors for robots.
+
+
+
+***
+(1) If you want to keep the expensive components used in this workshop afterwards we might need to ask for reimbursement afterwards.
