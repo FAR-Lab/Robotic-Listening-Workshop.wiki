@@ -23,11 +23,11 @@ The workshop is **limited to 10 participants**, so you are encouraged to sign up
 This workshop is set up as two Sunday sessions with two mid-week evening building and critique sessions. 
 
 ## Schedule 
-|                  Sunday (August 7th)                  |             Tuesday  (August 9th)           |            Thursday  (August 11th)           |                 Sunday (August 14th)                 |
-|:----------------------------------------|:------------------------------|:------------------------------|:--------------------------------------|
-|          Inspiration 10am - 11am                                         ||                                |                                        |
-|        Tools and "How to" 11am-2pm (w/ lunch break)       | Robot building + programming clinic 5pm-6:30pm | Robot building + programming clinic 5pm-6:30pm |          Finalizing projects 1pm-4pm          |
-| Brainstorming &  Early Sketches 2pm-4pm |          Critique 7pm-8pm         |          Critique 7pm-8pm         | Project presentation & Drinks 4pm-7pm |
+|                  Tuesday(August 9th)                  |             Wednesday (August 10th)           |            Thursday  (August 11th)      |
+|:----------------------------------------|:------------------------------|:------------------------------|
+|        Tools and "How to" 11am-12pm     | Robot building introduction 11am-12pm |     Questions and answers 11pm-12pm    |
+| Brainstorming &  Early Sketches 12pm-2pm|      Idea development and prototyping 12pm-2pm         |          Building time 12pm-1pm         |
+| | | Presentations and ideas 1pm-2pm|
 
 ## Details
 
