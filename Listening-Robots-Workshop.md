@@ -50,4 +50,4 @@ This workshop is set up as two Sunday sessions with two mid-week evening buildin
 
 
 ***
-(1) If you want to keep the expensive components used in this workshop afterwards we might need to ask for reimbursement afterwards.
+(1) If you want to keep the expensive components used in this workshop afterwards we might need to discuss some payment for the components/ replacments.
