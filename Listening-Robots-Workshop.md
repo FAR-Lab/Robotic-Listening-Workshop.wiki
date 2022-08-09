@@ -2,7 +2,7 @@
 
 **Join us at Cornell Tech for this hands-on workshop where we will be designing social robots that can listen to their surroundings and react appropriately.**
 
-<img src="https://github.com/FAR-Lab/Robotic-Listening-Workshop/blob/main/assets/guy-building-blossom.jpeg" width=800px>
+![](drawings/images/guy-building-blossom.jpeg)
 
 ### Motivation
 For robots to function in human society, they need to understand the social soundscape around them and use this understanding to provide appropriate interactions.
